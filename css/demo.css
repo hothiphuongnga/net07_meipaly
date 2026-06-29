@@ -1,0 +1,77 @@
+/*  external css */
+/* tất cả các thẻ h2 sẽ có kiểu này */
+
+
+/*  độ ưu tiên */
+
+/* 
+inline style : ưu tiên nhất
+internal
+extertal
+
+tag html : 1đ
+
+tên class: 10đ
+
+tên Id: 100đ
+important: 1000 đ
+
+*/
+.tag-discount {
+    font-size: 32px;
+    /* 16px 
+    = 1 rem
+    */
+    color: #fff;
+    background-color: #000;
+}
+
+h2 {
+    color: #f4b5b5 !important;
+    background-color: gray;
+}
+
+.voucher {
+    color: pink;
+    background-color: #fff;
+}
+
+#ivoucher {
+    color: orange;
+    background-color: #fff;
+}
+
+/*  class thep nằm trong class menu */
+.menu .thep{
+    color:aqua;
+}
+ /*  thep là con trục tiêos của menu thì mới ăn css */
+.menu>.thep {
+    color: rgb(2, 57, 39)
+}
+/*  thẻ nào có class là thep thì sẽ ăn */
+p.thep{
+
+}
+/*  cả h2 và p  */
+h2, p{
+
+}
+
+.box{
+    width: 300px;
+    border: 1px solid red;
+    /* background: orange; */
+    /* khoảng cách từ nội dung đến border */
+    padding: 10px 20px 30px 40px;
+    /*  1 giá trị : áp dụng cho 4 cạnh
+        2 giá trị:  value1 cho trên dứoi ,value2  cho trai phải 
+        4 giá trị:  trên phải dứoi trái 
+    */
+    margin: 50px;
+    /* padding-top: */
+    /* padding-bottom: */
+    /* padding-left: */
+    /* padding-right: */
+
+}
