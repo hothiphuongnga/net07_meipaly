@@ -1,3 +1,12 @@
+/* ====== GLOBAL CSS */
+:root {
+    --color-primary: #e72b4a;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: "Oswald", sans-serif;
 }
@@ -6,6 +15,8 @@ body {
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    /* khi mình thêm padding , thêm border sẽ không làm thay đổi width của phần t */
 }
 
 .container {
@@ -17,11 +28,48 @@ body {
     */
 }
 
+/* dùng chung cho những cái title ở dưới */
+.title {
+    text-align: center;
+    padding: 0 100px;
+}
+
+.title h3 {
+    font-weight: 300;
+    color: var(--color-primary);
+    font-size: 16px;
+}
+
+/* first-child: chỉnh cho thẻ đầu tiên 
+
+p:first-child: nếu thẻ đầu tiên là thẻ p thì dùng css này
+*/
+/* thẻ p đầu tiên trong title */
+.title p:first-of-type {
+    font-size: 50px;
+
+}
+
+/* thẻ p cuối trong title */
+.title p:last-of-type {
+    font-size: 14px;
+    font-weight: 500;
+    color: gray;
+}
+
 /* header */
 .header {
-    background: gray;
+    /* background: gray; */
     color: #fff;
     padding: 20px 0;
+    position: absolute;
+    /*  tiêu chí bám vào ? 
+    tìm xem bên ngoài có thằng nào có giá trị là posi: relative hay không , có thì bám kh thì bám vào body
+
+    */
+    width: 100%;
+    border-bottom: 1px solid #ffffff50;
+
 }
 
 .header ul li {
@@ -34,11 +82,12 @@ body {
 }
 
 .header ul li:hover {
-    color:red;
+    color: var(--color-primary);
 }
+
 /*  css cho thẻ li có class là active thì sẽ màu đỏ */
-.header ul li.active{
-    color: red;
+.header ul li.active {
+    color: var(--color-primary);
 }
 
 .header .header-content {
@@ -46,5 +95,429 @@ body {
     justify-content: space-between;
     /* align-items: ; */
     /* flex-direction: ; */
-    
+
+}
+
+/* ====== Carousel ===== */
+.carousel {
+    background-image: url(./../images/home_slider.jpg);
+    background-size: cover;
+    /* contain : giữ nguyên kích thước , có thể để lại khoản trắng cho khung
+    cover: zoom ảnh sao cho vừa với khung */
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+}
+
+.carousel .carousel-content {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    /* center:
+    space-between:
+    space-around"
+    */
+    align-items: center;
+}
+
+.carousel .carousel-content .carousel-group {
+    text-align: center;
+    width: 400px;
+}
+
+.carousel .carousel-content h2 {
+    font-weight: 400;
+}
+
+.carousel .carousel-content p {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.carousel .carousel-content button {
+    background-color: var(--color-primary);
+    color: #FFF;
+    border: 1px solid var(--color-primary);
+    padding: 10px 20px;
+    transition: all 1s;
+}
+
+.carousel .carousel-content button:hover {
+    background-color: rgb(135, 2, 2);
+
+}
+
+.carousel .carousel-content i {
+    animation: moveDown 4s infinite;
+}
+
+@keyframes moveDown {
+
+    /*  tại thời điẻm 0%  */
+    0% {
+        color: green;
+        transform: translate(0, 0);
+    }
+
+    /*  tại thời điểm 25% của 4s => 1s */
+    25% {
+        color: yellow;
+        transform: translate(50px, 0);
+    }
+
+    /* 2s */
+    50% {
+        color: pink;
+        transform: translate(50px, 50px);
+    }
+
+    /* 3s */
+    75% {
+        color: black;
+        transform: translate(0, 50px);
+    }
+
+    100% {
+        color: green;
+        transform: translate(0, 0);
+    }
+}
+
+/* @keyframes down {
+    0% {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(0, 40px);
+        opacity: 0;
+    }
+} */
+
+
+/* ======= SERVICE ====== */
+.service {
+    background-color: black;
+    color: #fff;
+    padding: 50px 0;
+}
+
+.service .service-content {}
+
+.service .service-content {}
+
+.service .service-content .service-title {}
+
+
+
+.service .service-content .service-slider {
+    padding-top: 20px;
+}
+
+.service .service-content .slider-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.service .service-content .slider-group .item {
+    background-color: #fff;
+    color: gray;
+    width: 210px !important;
+    height: 300px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    /* border-right: 0 solid transparent;
+    border-left: 0 solid transparent;
+    transition: all .5s; */
+    position: relative;
+}
+
+/* .service .service-content .slider-group .item:hover{
+        border-right: 40px solid var(--color-primary);
+        border-left: 40px solid transparent;
+
+} */
+/* .service .service-content .slider-group .item:after{
+    content:"after"
+ } */
+.service .service-content .slider-group .item::before {
+    content: "";
+    background: var(--color-primary);
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 0%;
+    width: 5px;
+    transition: all 0.5s;
+}
+
+.service .service-content .slider-group .item:hover::before {
+    height: 100%;
+}
+
+.service .service-content .slider-group .item i {
+    font-size: 60px;
+}
+
+.service .service-content .slider-group .item p {
+    text-transform: uppercase;
+    font-size: 20px;
+}
+
+/*  before, after */
+
+.slick-next.slick-arrow,
+.slick-prev.slick-arrow {
+    /* display: none !important; */
+}
+
+.service .service-content .slider-group .slick-dots li button:before {
+    color: #fff;
+    font-size: 20px;
+}
+
+.service .service-content .slider-group .slick-dots li.slick-active button:before {
+    color: var(--color-primary);
+}
+
+
+/* ====== BLOG =====*/
+.blog {
+    padding: 50px 0;
+}
+
+.blog .blog-content .blog-title h3 {
+    color: gray;
+}
+
+.blog .blog-content .blog-group {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /*  mỗi hàng 1 cột*/
+    gap: 10px;
+    /*  khoảng cách giăux các ô trong lưới */
+    padding-top: 20px;
+}
+
+/*  item 1 */
+.blog .blog-content .blog-group .blog-item.item-1 {
+    grid-column: 1/3;
+    grid-row: 1/3;
+}
+
+/*  item 10 */
+.blog .blog-content .blog-group .blog-item.item-10 {
+    /*  column */
+    grid-column: 3/5;
+    /*  row */
+    grid-row: 3/5;
+}
+
+.blog .blog-content .blog-item {
+    position: relative;
+}
+
+.blog .blog-content .blog-item:hover .blog-overlay {
+    opacity: 1;
+}
+
+.blog .blog-content .blog-item .blog-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 0, 0, 0.608);
+    opacity: 0;
+    transition: all 01s;
+
+}
+
+.blog .blog-content .blog-item .blog-overlay .icon {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background: #fff;
+    color: #000;
+    /* padding: 20px; */
+    width: 30px;
+    height: 30px;
+    /* text-align: center;
+    line-height: 30px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(40px);
+    transition: all 1s;
+
+
+}
+
+.blog .blog-content .blog-item .blog-overlay .logo {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    transform: translateY(40px);
+    transition: all 1s;
+}
+
+/* hover vao item thì kéo transform của logo và icon về 0  */
+.blog .blog-content .blog-item:hover .blog-overlay .logo,
+.blog .blog-content .blog-item:hover .blog-overlay .icon {
+    transform: translateY(0);
+}
+
+.blog .blog-content .blog-item .blog-overlay .logo p:first-of-type {
+    font-size: 23px;
+    color: gray;
+}
+
+.blog .blog-content .blog-item .blog-overlay .logo p:last-of-type {
+    font-size: 25px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.blog .blog-content .blog-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.9) grayscale(0.6);
+
+}
+
+
+/* ===== NUMBER ====== */
+.number {
+    background: #000;
+    color: #fff;
+    padding: 50px 0px;
+
+}
+
+.number .number-content {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.number .number-content .number-item {}
+
+.number .number-content .number-item p.counter {
+    font-size: 50px;
+    font-weight: 300;
+}
+
+.number .number-content .number-item p:last-child {
+    font-size: 20px;
+    color: gray;
+    font-weight: 500;
+}
+
+/* ====== experience ===== */
+.experience {
+    background-image: url(./../images/bussiness_img_1.jpg);
+    padding: 50px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.experience .experience-content {}
+
+.experience .experience-content .experience-title p:first-of-type {
+    color: #fff;
+}
+
+.experience .experience-content .video {
+    padding-top: 20px;
+}
+
+.experience .experience-content .video video {
+    object-fit: cover;
+}
+
+/* ======== CONTACT ======= */
+.contact {
+    padding: 50px 0;
+}
+
+.contact .contact-content {}
+
+.contact .contact-content .map-form {
+    display: flex;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.contact .contact-content .map-form .map {
+    width: 60%;
+}
+
+.contact .contact-content .map-form form {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact .contact-content .map-form form input,
+.contact .contact-content .map-form form textarea {
+    padding: 10px 20px;
+}
+
+.contact .contact-content .map-form form button {
+    padding: 20px 0;
+    text-transform: uppercase;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    transition: all .5s;
+}
+
+.contact .contact-content .map-form form button:hover {
+    background-color: var(--color-primary);
+}
+
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 100px 0;
+}
+
+.footer .footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer .footer-content .icons {
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer .footer-content .icons div {
+    background-color: gray;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    transition: all .5s;
+    cursor: pointer;
+}
+
+.footer .footer-content .icons div:hover {
+    background-color: var(--color-primary)
+}
+
+.backToTop{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
 }

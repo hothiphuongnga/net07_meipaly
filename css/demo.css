@@ -75,3 +75,23 @@ h2, p{
     /* padding-right: */
 
 }
+
+.grid-demo{
+    /* display: flex;
+    justify-content: space-between; */
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    /*  chia hàng thành 5 cột , mỗi cột = 1fr */
+    /* grid-template-rows: 2fr 1fr; */
+}
+
+
+.grid-item{
+    padding: 20px;
+    border: 1px solid black;
+}
+.grid-item.item-1{
+ grid-column: 1 / span 2;
+/*  span 2 tuong dduong keo dai 2 o  */
+ grid-row: 1/3;
+}

@@ -12,19 +12,47 @@
       rel="stylesheet"
     />
     <!-- Font awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- slick carousel -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.css"
+      integrity="sha512-wR4oNhLBHf7smjy0K4oqzdWumd+r5/+6QO/vDda76MW5iug4PT7v86FoEkySIJft3XA0Ae6axhIvHrqwm793Nw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css"
+      integrity="sha512-6lLUdeQ5uheMFbWm3CP271l14RsX1xtx+J5x2yeIDkkiBpeVTNhTqijME7GgRKKi6hCqovwCoBTlRBEC20M8Mg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- fancybox -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"
+    />
 
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
     <!-- header -->
-    <div class="header">
+    <div class="header" id="menu">
       <div class="container">
         <div class="header-content">
           <div class="logo">
             <p>
-                <i class="fa-brands fa-atlassian"></i>
-                Meipay</p>
+              <i class="fa-brands fa-atlassian"></i>
+              Meipay
+            </p>
           </div>
           <ul type="none">
             <li class="active">Home</li>
@@ -39,11 +67,493 @@
     </div>
 
     <!--  carousel -->
+    <div class="carousel">
+      <div class="container">
+        <div class="carousel-content">
+          <div class="carousel-group">
+            <h2>WELCOME TO MEIPALY AGENCY</h2>
+            <p>SMART WEB DESIGN AGENCY</p>
+            <button>Read more</button><br />
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- SERVICES -->
+    <!-- BEM
+      
+     -->
+    <div class="service">
+      <div class="container">
+        <div class="service-content">
+          <div class="service-title title">
+            <h3>SERVICES WE ARE OFFERING</h3>
+            <p>WE DESIGN DIGITAL PRODUCTS THAT HELP GROW BUSINESSES.</p>
+            <p>
+              We are committed to providing our customers with exceptional
+              service while offering our employees the best training.
+            </p>
+          </div>
+          <div class="service-slider">
+            <div class="slider-group">
+              <!-- item 1 -->
+              <div class="item">
+                <i class="fa fa-dice-d6"></i>
+                <p>
+                  app mobile <br />
+                  development
+                </p>
+              </div>
+              <!-- item 2 -->
+              <div class="item">
+                <i class="fa fa-dice-d6"></i>
+                <p>
+                  app mobile <br />
+                  development
+                </p>
+              </div>
+              <!-- item 3 -->
+              <div class="item">
+                <i class="fa fa-dice-d6"></i>
+                <p>
+                  app mobile <br />
+                  development
+                </p>
+              </div>
+              <!-- item 4 -->
+              <div class="item">
+                <i class="fa fa-dice-d6"></i>
+                <p>
+                  app mobile <br />
+                  development
+                </p>
+              </div>
+              <!-- item 5 -->
+              <div class="item">
+                <i class="fa fa-dice-d6"></i>
+                <p>
+                  app mobile <br />
+                  development
+                </p>
+              </div>
+              <!-- item 6 -->
+              <div class="item">
+                <i class="fa fa-dice-d6"></i>
+                <p>
+                  app mobile <br />
+                  development
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- BLOG -->
+    <div class="blog">
+      <div class="container">
+        <div class="blog-content">
+          <div class="title blog-title">
+            <h3>OUR NEWS & ARTICLES</h3>
+            <p>LATEST BLOG POSTS</p>
+            <p>
+              We are committed to providing our customers with exceptional
+              service while offering our employees the best training.
+            </p>
+          </div>
+          <div class="blog-group">
+            <!-- item 1 -->
+            <div class="blog-item item-1">
+              <img src="./images/showcase_img_1.webp" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/showcase_img_1.webp"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 2 -->
+            <div class="blog-item">
+              <img src="./images/grid-metro-2.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-2.jpg"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 3 -->
+            <div class="blog-item">
+              <img src="./images/grid-metro-3.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-3.jpg"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 4 -->
+            <div class="blog-item">
+              <img src="./images/grid-metro-4.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-4.jpg"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 5 -->
+            <div class="blog-item">
+              <img src="./images/grid-metro-5.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-5.jpg"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 6 -->
+            <div class="blog-item">
+              <img src="./images/grid-metro-6.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-6.jpg"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 7 -->
+            <div class="blog-item">
+              <img src="./images/grid-metro-7.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-7.jpg"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 8 -->
+            <div class="blog-item">
+              <img src="./images/grid-metro-8.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-8.jpg"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 79-->
+            <div class="blog-item">
+              <img src="./images/grid-metro-9.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-9.jpg"
+                    data-fancybox="gallery"
+                    data-caption="Caption #1"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+            <!-- item 10 -->
+            <div class="blog-item item-10">
+              <img src="./images/grid-metro-10.jpg" alt="" />
+              <!-- overlay -->
+              <div class="blog-overlay">
+                <!-- icon -->
+                <div class="icon">
+                  <a
+                    href="./images/grid-metro-10.jpg"
+                    data-fancybox="gallery"
+                    data-caption="hinh cai nón"
+                  >
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  </a>
+                </div>
+                <!-- logo -->
+                <div class="logo">
+                  <p>Logo</p>
+                  <p>FLIPPIN BIRD</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- number -->
+    <!-- div.number>.container>.number-content>.number-item*4>p*2 -->
+    <div class="number">
+      <div class="container">
+        <div class="number-content">
+          <div class="number-item">
+            <p class="counter">8,705</p>
+            <p>PROJECTS COMPLETED</p>
+          </div>
+          <div class="number-item">
+            <p class="counter">480</p>
+            <p>ACTIVE CLIENTS</p>
+          </div>
+          <div class="number-item">
+            <p class="counter">625</p>
+            <p>CUPS OF COFFEE</p>
+          </div>
+          <div class="number-item">
+            <p class="counter">9,774</p>
+            <p>HAPPY CLIENTS</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- EXPERIENCE -->
+    <div class="experience">
+      <div class="container">
+        <div class="experience-content">
+          <div class="title experience-title">
+            <h3>HOW DO WE WORKS</h3>
+            <p>HOW DO WE WORKS</p>
+            <p>
+              We are committed to providing our customers with exceptional
+              service while offering our employees the best training.
+            </p>
+          </div>
+          <div class="video">
+            <video
+              controls
+              height="500px"
+              poster="./images/home_slider.jpg"
+              src="./images/video.mp4"
+              width="100%"
+            ></video>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- CONTACT -->
+    <!-- div.contact>.container>.contact-content>.title.contact-title+.map-form>.map+form  -->
+    <div class="contact">
+      <div class="container">
+        <div class="contact-content">
+          <div class="title contact-title">
+            <p>CONTACT</p>
+            <p>
+              Thank you for your interest in our website & our services. If you
+              have any questions, please write us a message now!
+            </p>
+          </div>
+          <div class="map-form">
+            <div class="map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.5097522715814!2d106.6772683748951!3d10.772215389376235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752fca39e3b493%3A0x865af6a617c57d82!2zVHJ1bmcgVMOibSDEkMOgbyBU4bqhbyBM4bqtcCBUcsOsbmggQ3liZXJTb2Z0IC0gQ8ahIFPhu58gUXXhuq1uIDMsIFRQLkhDTQ!5e0!3m2!1svi!2s!4v1783244139237!5m2!1svi!2s"
+                width="100%"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+              <!-- <iframe src="https://cssgridgarden.com/" frameborder="0"></iframe>-->
+            </div>
+            <form action="">
+              <input placeholder="Username" type="text" />
+              <input placeholder="Email" type="email" />
+              <textarea
+                placeholder="Ask a question..."
+                rows="15"
+                name=""
+                id=""
+              ></textarea>
+              <button>submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- footer -->
+    <div class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>© 2021 UI-CYBERSOFT. ALL RIGHTS RESERVED.</p>
+          <div class="icons">
+            <div>
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div>
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <div>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+            <div>
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- backtotop -->
+    <div class="backToTop">
+      <button>
+        <a href="#menu">
+          <i class="fa-solid fa-chevron-up"></i>
+        </a>
+      </button>
+    </div>
+
+    <!-- jquery -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!-- waypoint -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.js"
+      integrity="sha512-ZKNVEa7gi0Dz4Rq9jXcySgcPiK+5f01CqW+ZoKLLKr9VMXuCsw3RjWiv8ZpIOa0hxO79np7Ec8DDWALM0bDOaQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- slick -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"
+      integrity="sha512-HGOnQO9+SP1V92SrtZfjqxxtLmVzqZpjFFekvzZVWoiASSQgSr4cw9Kqd2+l8Llp4Gm0G8GIFJ4ddwZilcdb8A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!-- fancybox -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+
+    <!-- couting up js -->
+    <script src="./js/jquery.countup.js"></script>
+
+    <!-- 
+     document.querySelector("h1").style.color = "red"; js thường
+     $("h1").css("color","red") jquey
+     -->
+    <script>
+      $(document).ready(function () {
+        $(".slider-group").slick({
+          slidesToShow: 5, // số item hiển thị
+          slidesToScroll: 1,
+          autoplay: true,
+          autoplaySpeed: 2000,
+          arrows: false,
+          dots: true,
+        });
+      });
+
+      Fancybox.bind("[data-fancybox]", {
+        // Your custom options
+      });
+      $(".counter").countUp();
+    </script>
   </body>
 </html>
